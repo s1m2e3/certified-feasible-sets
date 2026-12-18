@@ -1,0 +1,16 @@
+name: certified-feasible-sets
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=2.5
+  - scipy=1.18
+  - numba=0.68
+  - cvxpy=1.9
+  - shapely=2.2
+  - sympy=1.14
+  - scikit-learn=1.10
+  - matplotlib=3.11
+  - pip
+  - pip:
+      - torch==2.14.*

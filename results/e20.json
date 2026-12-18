@@ -1,0 +1,50 @@
+[
+ {
+  "spring": "duffing",
+  "epsf": 0.15,
+  "max_share_median": 0.2754178268066293,
+  "max_share_max": 0.560432917955827,
+  "pairs_over_0.1pct_min": 7,
+  "pairs_over_0.1pct_median": 19.5
+ },
+ {
+  "spring": "duffing",
+  "epsf": 0.05,
+  "max_share_median": 0.3632383236069615,
+  "max_share_max": 0.7534075927041943,
+  "pairs_over_0.1pct_min": 5,
+  "pairs_over_0.1pct_median": 17.0
+ },
+ {
+  "spring": "duffing",
+  "epsf": 0.02,
+  "max_share_median": 0.24514780542536133,
+  "max_share_max": 0.9399349965065043,
+  "pairs_over_0.1pct_min": 2,
+  "pairs_over_0.1pct_median": 16.0
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.15,
+  "max_share_median": 0.33467587606243115,
+  "max_share_max": 0.8560568655051178,
+  "pairs_over_0.1pct_min": 9,
+  "pairs_over_0.1pct_median": 20.0
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.05,
+  "max_share_median": 0.5347199170173834,
+  "max_share_max": 0.7361132140537021,
+  "pairs_over_0.1pct_min": 5,
+  "pairs_over_0.1pct_median": 18.0
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.02,
+  "max_share_median": 0.2367399693073824,
+  "max_share_max": 0.9599655568928217,
+  "pairs_over_0.1pct_min": 3,
+  "pairs_over_0.1pct_median": 16.0
+ }
+]

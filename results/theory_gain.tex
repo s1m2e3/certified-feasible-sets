@@ -1,0 +1,119 @@
+% t_b
+\begin{equation}
+t_{b} = \frac{- \ell + \sqrt{2 L_{bb} s + \ell^{2}}}{L_{bb}}
+\end{equation}
+
+% t_b as L_bb -> 0 (leak limited)
+\begin{equation}
+\frac{s}{\ell}
+\end{equation}
+
+% t_b as leak -> 0 (curvature limited)
+\begin{equation}
+\frac{\sqrt{2} \sqrt{s}}{\sqrt{L_{bb}}}
+\end{equation}
+
+% elasticity d log t_b / d log L_bb
+\begin{equation}
+\frac{- L_{bb} s - \ell^{2} + \ell \sqrt{2 L_{bb} s + \ell^{2}}}{2 L_{bb} s + \ell^{2} - \ell \sqrt{2 L_{bb} s + \ell^{2}}}
+\end{equation}
+
+% elasticity d log t_b / d log leak
+\begin{equation}
+- \frac{\ell}{\sqrt{2 L_{bb} s + \ell^{2}}}
+\end{equation}
+
+% elasticities in s, leak, L_bb sum to 0 (scale invariance)
+\begin{equation}
+0
+\end{equation}
+
+% set mass g, normal form
+\begin{equation}
+g = \frac{\operatorname{erf}{\left(\frac{\sqrt{2} \left(- a_{1} + \delta^{2} - \left(\sqrt{b_{1}} - t_{b}\right)^{2}\right)}{2 s_{M}} \right)}}{2} + \frac{1}{2}
+\end{equation}
+
+% value of radius dg/dt_b
+\begin{equation}
+\frac{\sqrt{2} \left(\sqrt{b_{1}} - t_{b}\right) e^{- \frac{\left(a_{1} - \delta^{2} + \left(\sqrt{b_{1}} - t_{b}\right)^{2}\right)^{2}}{2 s_{M}^{2}}}}{\sqrt{\pi} s_{M}}
+\end{equation}
+
+% value of centre dg/da_1
+\begin{equation}
+- \frac{\sqrt{2} e^{- \frac{\left(a_{1} - \delta^{2} + \left(\sqrt{b_{1}} - t_{b}\right)^{2}\right)^{2}}{2 s_{M}^{2}}}}{2 \sqrt{\pi} s_{M}}
+\end{equation}
+
+% value of centre dg/db_1
+\begin{equation}
+\frac{\sqrt{2} \left(- \sqrt{b_{1}} + t_{b}\right) e^{- \frac{\left(a_{1} - \delta^{2} + \left(\sqrt{b_{1}} - t_{b}\right)^{2}\right)^{2}}{2 s_{M}^{2}}}}{2 \sqrt{\pi} \sqrt{b_{1}} s_{M}}
+\end{equation}
+
+% volume limit (delta = 0, t_b << sqrt(b_1)): margin
+\begin{equation}
+- a_{1} + 2 \sqrt{b_{1}} t_{b} - b_{1} - t_{b}^{2}
+\end{equation}
+
+% s_M^2 = Var Q
+\begin{equation}
+s_{M}^{2} = C_{AB} \left(2 - \frac{2 t_{b}}{\sqrt{b_{1}}}\right) + V_{A} + V_{B} \left(1 - \frac{t_{b}}{\sqrt{b_{1}}}\right)^{2}
+\end{equation}
+
+% E Q (second order)
+\begin{equation}
+\mu_{Q} = a_{1} + b_{1} + t_{b}^{2} - 2 t_{b} \left(- \frac{V_{B}}{8 b_{1}^{\frac{3}{2}}} + \sqrt{b_{1}}\right)
+\end{equation}
+
+% nu, a
+\begin{equation}
+\left[ \nu = \frac{2 \mu_{Q}^{2}}{s_{M}^{2}}, \  a = \frac{s_{M}^{2}}{2 \mu_{Q}}\right]
+\end{equation}
+
+% set mass g, Wilson-Hilferty form (used)
+\begin{equation}
+g = \frac{\operatorname{erf}{\left(\frac{3 \sqrt{\nu} \left(-1 + \frac{2}{9 \nu} + \frac{\delta^{\frac{2}{3}}}{\sqrt[3]{a} \sqrt[3]{\nu}}\right)}{2} \right)}}{2} + \frac{1}{2}
+\end{equation}
+
+% check: dg/dt_b > 0 at a typical point
+\begin{equation}
+1.48277647085646
+\end{equation}
+
+% GP worth its pick cost iff c_pick <
+\begin{equation}
+c^{*}_{pick} = \frac{c_{S} \left(\bar{g}_{G} q_{G} - \bar{g}_{S} q_{S}\right)}{\bar{g}_{S} q_{S}}
+\end{equation}
+
+% mu_W
+\begin{equation}
+\mu_{W} = \left(-1 + \frac{t_{b}}{\sqrt{b_{1}}}\right) \left(h^{2} - 2 h r_{u}\right)
+\end{equation}
+
+% sigma_W
+\begin{equation}
+\sigma_{W} = 2 h \sigma_{u} \left(1 - \frac{t_{b}}{\sqrt{b_{1}}}\right)
+\end{equation}
+
+% fresh mass of a continuation step
+\begin{equation}
+f_{cont} = \int\limits_{0}^{\infty} \frac{\sqrt{2} \left(- \frac{\operatorname{erf}{\left(\frac{\sqrt{2} \mu_{M}}{2 s_{M}} \right)}}{2} - \frac{\operatorname{erf}{\left(\frac{\sqrt{2} \left(- \mu_{M} - w\right)}{2 s_{M}} \right)}}{2}\right) e^{- \frac{\left(- \mu_{W} + w\right)^{2}}{2 \sigma_{W}^{2}}}}{2 \sqrt{\pi} \sigma_{W}}\, dw
+\end{equation}
+
+% drift optimal step (max mu_W)
+\begin{equation}
+h_{*} = r_{u}
+\end{equation}
+
+% continuation preferred iff
+\begin{equation}
+\frac{f_{cont}}{c_{cont}} > \frac{qg}{c_{glob}}
+\end{equation}
+
+% d t_b per rollout from one more probe
+\begin{equation}
+\frac{\kappa \left(- L_{bb} s \left(\kappa + \sqrt{p}\right) + \left(- \ell \sqrt[4]{p} + \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}\right) \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}\right)}{4 L_{bb} p^{\frac{3}{4}} \left(\kappa + \sqrt{p}\right)^{2} \left(n + 1\right) \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}}
+\end{equation}
+
+% marginal mass per rollout from probes
+\begin{equation}
+\frac{dg/dt_{b} \kappa \left(- L_{bb} s \left(\kappa + \sqrt{p}\right) + \left(- \ell \sqrt[4]{p} + \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}\right) \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}\right)}{4 L_{bb} p^{\frac{3}{4}} \left(\kappa + \sqrt{p}\right)^{2} \left(n + 1\right) \sqrt{2 L_{bb} s \left(\kappa + \sqrt{p}\right) + \ell^{2} \sqrt{p}}}
+\end{equation}

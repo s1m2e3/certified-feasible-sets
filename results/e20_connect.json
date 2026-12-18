@@ -1,0 +1,50 @@
+[
+ {
+  "spring": "duffing",
+  "epsf": 0.15,
+  "n": 64,
+  "coupled": 40,
+  "components": 1,
+  "per_wall_median": 21
+ },
+ {
+  "spring": "duffing",
+  "epsf": 0.05,
+  "n": 64,
+  "coupled": 43,
+  "components": 1,
+  "per_wall_median": 21
+ },
+ {
+  "spring": "duffing",
+  "epsf": 0.02,
+  "n": 64,
+  "coupled": 48,
+  "components": 1,
+  "per_wall_median": 20
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.15,
+  "n": 64,
+  "coupled": 40,
+  "components": 1,
+  "per_wall_median": 23
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.05,
+  "n": 64,
+  "coupled": 38,
+  "components": 1,
+  "per_wall_median": 21
+ },
+ {
+  "spring": "dwell",
+  "epsf": 0.02,
+  "n": 64,
+  "coupled": 45,
+  "components": 1,
+  "per_wall_median": 20
+ }
+]
